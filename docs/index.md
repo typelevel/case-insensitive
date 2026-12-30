@@ -1,6 +1,6 @@
 # case-insensitive - Case Insensitive structures for Scala
 
-[![Actions Status](https://github.com/typelevel/case-insensitive/workflows/CI/badge.svg)](https://github.com/typelevel/case-insensitive/actions)[![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.typelevel/case-insensitive_2.13/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.typelevel/case-insensitive_2.13) ![Code of Conduct](https://img.shields.io/badge/Code%20of%20Conduct-Scala-blue.svg)
+[![Actions Status](https://github.com/typelevel/case-insensitive/workflows/CI/badge.svg)](https://github.com/typelevel/case-insensitive/actions)[![Maven Central](https://img.shields.io/maven-central/v/org.typelevel/case-insensitive_2.13)](https://central.sonatype.com/artifact/org.typelevel/case-insensitive_2.13) ![Code of Conduct](https://img.shields.io/badge/Code%20of%20Conduct-Scala-blue.svg)
 
 `case-insensitive` provides a case-insensitive string type for Scala.
 Design goals are:
